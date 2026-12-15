@@ -1,0 +1,2 @@
+*.sql linguist-language=SQL linguist-detectable
+sample/sample_data.sql linguist-generated
