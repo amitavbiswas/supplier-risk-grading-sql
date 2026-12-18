@@ -1,8 +1,22 @@
+<!-- house-style -->
+<div align="center">
+
+<a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html"><img src="screenshots/output-1.png" alt="Live result: grade, segment, action and reason for every supplier" width="100%"></a>
+
 # Supplier Credit Risk Grading (SQL)
 
-**One read-only MySQL query that scores every supplier in a lending book with RFM, turns the score into an A to D risk grade, recommends what to do with the credit limit, ranks the collection call list and explains each decision in plain English.**
+<p><b>One read-only MySQL query that grades every supplier A to D, says what to do with the credit limit, and explains why.</b></p>
 
-`MySQL 8` · `RFM segmentation` · `Credit risk` · `Window functions` · `CTEs` · `Metabase`
+<p><img src="https://img.shields.io/badge/MySQL-8-ffb547?style=flat-square&labelColor=070b1a&logo=mysql&logoColor=white" alt="MySQL 8">
+<img src="https://img.shields.io/badge/Method-RFM-ffb547?style=flat-square&labelColor=070b1a" alt="Method RFM">
+<img src="https://img.shields.io/badge/SQL-CTEs%20%2B%20window%20functions-ffb547?style=flat-square&labelColor=070b1a" alt="SQL CTEs + window functions">
+<img src="https://img.shields.io/badge/BI-Metabase-ffb547?style=flat-square&labelColor=070b1a&logo=metabase&logoColor=white" alt="BI Metabase"></p>
+
+<p><a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html">Case study</a> &nbsp;·&nbsp; <a href="#how-a-grade-is-made">How a grade is made</a> &nbsp;·&nbsp; <a href="#run-it-yourself">Run it yourself</a> &nbsp;·&nbsp; <a href="COLUMNS.md">Columns</a></p>
+
+</div>
+
+---
 
 Built by **Amitav Biswas**, Senior Data & BI Analyst, for a bank-funded embedded lending product in Bangladesh.
 
@@ -13,8 +27,6 @@ Built by **Amitav Biswas**, Senior Data & BI Analyst, for a bank-funded embedded
 | **Algorithm** | 27 commented steps, calculated at four points in time |
 | **Inputs** | Three tables: invoices, disbursements, collections |
 | **Footprint** | Read-only. No stored procedure, no Python, no table created |
-
----
 
 ## The problem
 
@@ -164,12 +176,20 @@ The score alone says "steady". The action says "look closer", because the direct
 
 Live result in Metabase. Only the supplier IDs are masked.
 
-![View 1: grade, segment, action and reason](screenshots/output-1.png)
-![View 2: RFM scores, final score, confidence and trend](screenshots/output-2.png)
-![View 3: behaviour, watch flags and grade history](screenshots/output-3.png)
-![View 4: portfolio at risk and upcoming dues](screenshots/output-4.png)
-![View 5: delay mix](screenshots/output-5.png)
-![View 6: score breakdown, write-offs and explanation](screenshots/output-6.png)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-1.png"><img src="screenshots/output-1.png" alt="View 1: grade, segment, action and reason"></a><br><sub>View 1: grade, segment, action and reason</sub></td>
+<td width="50%" valign="top"><a href="screenshots/output-2.png"><img src="screenshots/output-2.png" alt="View 2: RFM scores, final score, confidence and trend"></a><br><sub>View 2: RFM scores, final score, confidence and trend</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-3.png"><img src="screenshots/output-3.png" alt="View 3: behaviour, watch flags and grade history"></a><br><sub>View 3: behaviour, watch flags and grade history</sub></td>
+<td width="50%" valign="top"><a href="screenshots/output-4.png"><img src="screenshots/output-4.png" alt="View 4: portfolio at risk and upcoming dues"></a><br><sub>View 4: portfolio at risk and upcoming dues</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-5.png"><img src="screenshots/output-5.png" alt="View 5: delay mix"></a><br><sub>View 5: delay mix</sub></td>
+<td width="50%" valign="top"><a href="screenshots/output-6.png"><img src="screenshots/output-6.png" alt="View 6: score breakdown, write-offs and explanation"></a><br><sub>View 6: score breakdown, write-offs and explanation</sub></td>
+</tr>
+</table>
 
 Two things to look for:
 
@@ -260,3 +280,13 @@ The query went through ten versions. These are the changes that mattered; timing
 ## Note on data
 
 Table and column names are generalised. This repository holds no raw production data. The screenshots come from the live report, with only the supplier IDs masked. The worked example and the sample data are made up.
+
+---
+
+<div align="center">
+
+<b>Amitav Biswas</b> · Senior Data &amp; BI Analyst · Dhaka, Bangladesh
+
+<a href="https://amitavbiswas.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html">Case study</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">More projects</a>
+
+</div>
